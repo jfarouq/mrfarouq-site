@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "GPU Launch at Miami International",
+    date: "2026-12-01",
+    credit: "Made by J.P.",
+    model: "Nano Banana 2",
+    prompt: "<subject>Jensen Huang holding an RPG that launches a Graphics Card that resembles the B300. No text.</subject>\n<setting>Wilcox Field (FAA: KMIA), Miami, FL with a colorful, purplish pinkish dusk. No text.</setting>\n<intricacies>Preserve the <subject>'s leather jacket with stunning detail. It is the highlight of the image.</intricacies>\n<style>In the style of the most anticipated game from the devs behind Red Dead (90s Miami, semi-realistic rendered pop art / vector style with ray tracing, decent quality, but clearly video game)</style>",
+    quote: "I made my image effectively by paraphrasing the words “Grand Theft Auto” by describing it as the “most anticipated game from the devs behind Red Dead.” I also provided the rough style (90s Miami) and feel (semi-realistic rendered pop art / vector style, clearly video game). The latter used very precise terminology that is very effective in conveying the GTA 6 art style.",
+    image: "blog_2026-12-01_jp_nanobanana2_gpu_launcher.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "Neon Miami Balcony",
     date: "2026-12-01",
     credit: "Made by D.T.",
