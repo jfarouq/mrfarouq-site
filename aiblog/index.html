@@ -189,6 +189,9 @@
       color: #333;
       font-style: italic;
     }
+    .details p { margin: 0 0 0.5rem; }
+    .details p:last-child { margin-bottom: 0; }
+    .details strong { font-style: normal; font-family: "Coustard", serif; font-weight: normal; color: #0f1b3d; }
     .empty {
       color: #fff;
       text-align: center;
@@ -282,6 +285,7 @@
           ${p.text ? `<p class="text">${escapeHtml(p.text)}</p>` : ""}
           ${(p.prompt || p.promptParts) ? `<div class="prompt-box">${p.promptParts ? `<dl class="prompt-grid">${p.promptParts.map(x => `<dt>${escapeHtml(x.label)}</dt><dd>${escapeHtml(x.value)}</dd>`).join("")}</dl>` : ""}${p.prompt ? `<span class="label">PROMPT</span><span class="ptext">${escapeHtml(p.prompt)}</span>` : ""}</div>` : ""}
           ${p.quote ? `<blockquote class="quote">&ldquo;${escapeHtml(p.quote)}&rdquo;</blockquote>` : ""}
+          ${p.details ? `<blockquote class="quote details">${p.details.map(d => `<p><strong>${escapeHtml(d.label)}:</strong> ${escapeHtml(d.value)}</p>`).join("")}</blockquote>` : ""}
           ${image}
           ${links}
           ${tags}

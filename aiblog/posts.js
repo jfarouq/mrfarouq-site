@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "Strange Cloak",
+    date: "2026-11-16",
+    credit: "Made by D.T.",
+    model: "Nano Banana 2",
+    prompt: "A realistic fantasy photograph of a dark red sorcerer's cloak with a high collar, similar to Dr. Strange's cloak, floating mid-air as if worn by an invisible person. The cloak is made of red velvet with detailed glowing gold embroidery along the edges. Parts of the red fabric are becoming see-through and transparent, bending light so you can see the background behind it. Glowing blue and gold energy ripples across the fabric. The setting is an old wizard room with stone arches, dusty bookshelves, and sunlight streaming through a large stained-glass window. Focused shot on the cloak with a softly blurred background.",
+    details: [{"label": "Product Name", "value": "Strange Cloak"}, {"label": "Description", "value": "A magic cloak inspired by Dr. Strange's levitation cape. It has a high collar and can float and move on its own. When you turn it on, the fabric bends light rays around your body, making both you and the cloak completely invisible."}, {"label": "Reflection", "value": "Writing out the detailed prompt helped me get the exact image I wanted. By describing the background with stone walls and bookshelves, it made it really easy to see the cloak turning invisible because you can actually see the room through the fabric. Telling the AI to add glowing gold edges and blue magic energy showed the invisibility power in action, making the final picture look like a real movie scene instead of just making the cloak disappear completely."}],
+    image: "blog_2026-11-16_dt_nanobanana2_strange_cloak.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "San Francisco Sunset Slugger",
     date: "2026-12-01",
     credit: "Made by C.K.",
