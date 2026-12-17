@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "AeroBloom",
+    date: "2026-11-16",
+    credit: "Made by C.H.",
+    model: "Nano Banana 2",
+    prompt: "S - Subject: The main focus is AeroBloom, a futuristic plant pot designed to grow healthy plants using moisture collected from the surrounding air.\n\nS - Setting: Place the product in a modern, minimalist apartment with large windows, natural sunlight, and a few other indoor plants. Show AeroBloom sitting on a wooden table in a bright and peaceful living space.\n\nI - Intricacies: The planter should have a sleek, rounded design with a transparent water collection chamber, small ventilation openings that absorb moisture from the air, and a glowing LED indicator showing the water collection process. Include a visible water level inside the chamber and a small digital screen displaying humidity levels and plant health. Use a combination of white, sage green, and silver with subtle glowing blue details to represent its advanced technology. The plant growing inside should look fresh, green, and healthy.\n\nS - Style: Use a photorealistic, high-end commercial product photography style. The image should look like an actual advertisement for a new futuristic technology product, with soft natural lighting, realistic materials, sharp details, and a clean composition. Make the product the clear focal point of the image.",
+    details: [{"label": "Product Name", "value": "AeroBloom"}, {"label": "Description", "value": "AeroBloom is a smart planter that collects moisture from the air and converts it into water to automatically water plants. It allows people to grow healthy plants without needing to manually add water. It also includes a digital screen that displays humidity levels, water levels, and plant health."}, {"label": "Reflection", "value": "My prompt helped achieve my intended result by clearly describing the product's appearance, features, setting, and overall style. Including specific details such as the transparent water chamber, LED indicators, and digital screen helped make the product look realistic and futuristic. I also specified the colors and lighting to create a clean and modern appearance. Using all four parts of the SSIS Image Prompt Protocol helped Gemini understand my idea and turn it into a visual design that matched my expectations."}],
+    image: "blog_2026-11-16_ch_nanobanana2_aerobloom.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "InvisiBrella",
     date: "2026-11-16",
     credit: "Made by S.C.",
