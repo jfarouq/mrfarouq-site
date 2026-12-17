@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "Autocoffee",
+    date: "2026-11-16",
+    credit: "Made by L.Z.",
+    model: "Nano Banana 2",
+    prompt: "Generate an image of a self-serving coffee cup that drains and fills by itself. It is located in a busy cafe with warm lights and ambiance in the winter time with snow outside and people in warm clothing such as sweaters. The camera angle should just look like a third-person point of view with the coffee cup spinning in the air to clean itself above a tabletop and then another coffee cup already floating to a customer. The atmosphere should feel fairly like straight out of a fairy tale. The artistic style should be warm and semi-realistic.",
+    details: [{"label": "Product Name", "value": "Autocoffee"}, {"label": "Description", "value": "My product is an automated machine for a magical cafe experience. The coffee cup is able to float into the hands of the customer, and it can self-clean and fill with automated machines that can auto-clean and detect when the coffee cup is there to fill it up with coffee. Once the customer finishes drinking, the coffee cup will automatically detect that itself and float back to the cleaning and making station, where it will spin to clean itself while the excess coffee or stains are collected with the spinning gear and cup as it spins."}, {"label": "Reflection", "value": "This prompt achieved the warmness and calmness I was trying to achieve in a warm cafe in the winter, as the coffee shines in that kind of background/environment. I think the AI also made some creative choices itself, decorating the cafe with Christmas lights to bring up the awareness and contrast to the outside I was looking for, and it was able to decorate the whole cafe with a cohesive style of lamps and lights that really bring the coffee and its magicalness to life. Overall, the person receiving the coffee is also really warm. I think the prompt of a fairytale-like situation made the situation and the image feel overall very supported and the coffee cup shine."}],
+    image: "blog_2026-11-16_lz_nanobanana2_autocoffee.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "Strange Cloak",
     date: "2026-11-16",
     credit: "Made by D.T.",
