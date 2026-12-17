@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "Miami Sunset Video Game Portrait",
+    date: "2026-12-01",
+    credit: "Made by L.S.",
+    model: "Nano Banana 2",
+    prompt: "Create a stylish portrait of a young Korean woman based on my uploaded photo, preserving her recognizable facial features. Place her in a vibrant Miami-inspired coastal city at sunset, surrounded by palm trees, colorful art deco buildings, and luxury cars. Use warm golden lighting, dramatic shadows, and vivid pink, orange, and turquoise colors. Render the image in a semi-realistic digital painting style with crisp details, cinematic lighting, smooth textures, and the polished, colorful aesthetic of a modern open world crime action video game screen.",
+    quote: "I used descriptive prompting by focusing on the visual characteristics of the artwork rather than directly naming the game. Phrases such as “vibrant Miami-inspired coastal city,” “colorful Art Deco buildings,” “palm trees,” “luxury cars,” and “vivid pink, orange, and turquoise colors” helped recreate the tropical, urban atmosphere. Additionally, “semi-realistic digital painting,” “cinematic lighting,” “crisp details,” and “polished, colorful aesthetic of a modern open world crime action video game” helped capture the recognizable artistic style.",
+    image: "blog_2026-12-01_ls_nanobanana2_miami.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "Impossible Image Challenge",
     date: "2026-11-26",
     credit: "Made by T.L.",
