@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "HydroPod360",
+    date: "2026-11-16",
+    credit: "Made by M.L.",
+    model: "Nano Banana 2",
+    prompt: "A futuristic shower capsule made of transparent curved glass and silver metal, placed in a modern luxury bathroom with gray stone walls and white tiled floors. Inside the capsule, a woman in a dark green swimsuit stands with her eyes closed and arms crossed, surrounded by gentle water mist. The pod has glowing blue and green LED lights, a circular light ring at the top, and a digital touchscreen on the side to control the shower settings. Large windows bring in soft natural sunlight, creating a relaxing atmosphere. Realistic water droplets on the glass, detailed reflections, and a straight-on eye-level camera angle. Realistic, high quality commercial product photography with a clean, luxurious, and futuristic style.",
+    details: [{"label": "Product Name", "value": "HydroPod360"}, {"label": "Description", "value": "A futuristic automated shower and drying system where you simply stand inside, and it fully washes, lathers, and dries your entire body in 3 minutes using precision water jets, bubble soap mist, and warm air technology without requiring any manual effort."}, {"label": "Reflection", "value": "My prompt helped create the image I wanted by clearly describing the shower capsule, its features, and the environment around it. I included details like the blue and green LED lights, water mist, and digital touchscreen to make the product look futuristic. I also described the modern bathroom, natural lighting, and photorealistic style to make the image look realistic and professional, like an actual product advertisement."}],
+    image: "blog_2026-11-16_ml_nanobanana2_hydropod360.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "RainFold",
     date: "2026-11-16",
     credit: "Made by B.L.",
