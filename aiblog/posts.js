@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "InvisiBrella",
+    date: "2026-11-16",
+    credit: "Made by S.C.",
+    model: "Nano Banana 2",
+    prompt: "Subject: Make a product image for an umbrella (product name: InvisiBrella) with a semi-transparent person clearly visible underneath it, showing the person's translucent body and clothing instead of making the person disappear completely.\n\nSetting: A rainy city street with the InvisiBrella user walking among other people carrying normal umbrellas. The other people can clearly see the umbrella user but do not seem to notice anything unusual.\n\nIntricacies: The umbrella and the person underneath it should both be translucent and partially see-through, like a faint glass or holographic silhouette. The person's head, arms, body, legs, and clothing must remain visibly recognizable through the transparency. The umbrella should not appear to float by itself. Show rain, wet streets, realistic reflections, and dramatic lighting.\n\nStyle: Make an image in the style of a realistic futuristic product advertisement, high-quality commercial photography, clean composition, realistic translucent effects.",
+    details: [{"label": "Product Name", "value": "InvisiBrella"}, {"label": "Description", "value": "InvisiBrella is a futuristic umbrella that makes the person underneath its canopy transparent."}, {"label": "Reflection", "value": "When I first included the idea that the person should become invisible, the AI made both the person and the umbrella completely invisible. I changed the prompt to specifically ask for a semi-transparent person and umbrella instead. This made the person and umbrella remain visible while still showing the transparent effect I wanted."}],
+    image: "blog_2026-11-16_sc_nanobanana2_invisibrella.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "HydroPod360",
     date: "2026-11-16",
     credit: "Made by M.L.",
