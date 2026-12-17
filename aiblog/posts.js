@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "HeartHealer",
+    date: "2026-11-16",
+    credit: "Made by P.T.",
+    model: "Nano Banana 2",
+    prompt: "Generate a realistic render of a heartbreak therapy device called the HeartHealer resting on a wooden tabletop in a softly lit, cozy bedroom setting. The device is a matte white product with translucent glowing pink fibers along the edges. Clean layout, floating holographic screen showing calm heartbeat waveforms and status of emotion. The machine has a futuristic medical aesthetic, crisp studio lighting, highly detailed, photorealistic.",
+    details: [{"label": "Product Name", "value": "HeartHealer"}, {"label": "Description", "value": "It is a device that is used to mend your heart after a heartbreak. It is effective in 99.9% of heartbreak cases, and it is projected to be widely accessible. Utilizing heartbeat frequency and real-time stress monitoring, it fixes the neural and physiological pathways triggered by severe emotional trauma and actively stabilizes emotions."}, {"label": "Reflection", "value": "By combining the specific material finish I wanted (matte white), glowing edge details (translucent pink fibers), the design components of the machine (floating holographic screen), and a “futuristic medical aesthetic,” the prompt guided the model to clearly achieve and generate a render that was accurate to my vision."}],
+    image: "blog_2026-11-16_pt_nanobanana2_hearthealer.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "Autocoffee",
     date: "2026-11-16",
     credit: "Made by L.Z.",
