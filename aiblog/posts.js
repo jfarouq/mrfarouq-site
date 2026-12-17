@@ -20,6 +20,15 @@
 
 const POSTS = [
   {
+    title: "Dragon Attack in the Server Room",
+    date: "2026-10-30",
+    credit: "Made by J.T.",
+    model: "Nano Banana 2",
+    prompt: "The artwork is a vibrant, comic-style digital illustration depicting a terrifying purple dragon attacking IT workers inside a spooky, Halloween-themed SSIS production server room.",
+    image: "blog_2026-10-30_jt_nanobanana2_server_dragon.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "AeroBloom",
     date: "2026-11-16",
     credit: "Made by C.H.",
