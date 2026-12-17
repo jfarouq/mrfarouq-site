@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "RainFold",
+    date: "2026-11-16",
+    credit: "Made by B.L.",
+    model: "Nano Banana 2",
+    prompt: "Subject: Create a product image for RainFold, a compact umbrella whose wet canopy retracts into a rigid carrying case built into its handle.\n\nSetting: A building entrance on a rainy day, with a wet sidewalk visible through the glass doors.\n\nIntricacies: Show one umbrella halfway retracted into a translucent smoke-gray cylinder, with the folded yellow canopy still visible at the top. Show small water droplets running down the inside of the cylinder into a clear collection cup at the base. Use a close three-quarter view with the entire product centered in the frame.\n\nStyle: Clean industrial design render with realistic materials, soft daylight, and a softly blurred background.",
+    details: [{"label": "Product Name", "value": "RainFold"}, {"label": "Description", "value": "RainFold is an umbrella that retracts into its own bottle-sized handle, which doubles as a sealed carrying case. Water from the folded canopy drains through a perforated plate into a clear cup at the bottom. The cup unscrews so you can empty it before putting RainFold back in your bag."}, {"label": "Reflection", "value": "My first attempts produced a regular open umbrella with a curved handle, so I revised the prompt to describe RainFold as a bottle-sized cylinder in its packed state. I requested a cutaway and listed the parts from top to bottom so the image could show where the wet canopy folds away and how the water drains into the removable cup."}],
+    image: "blog_2026-11-16_bl_nanobanana2_rainfold.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "Glowpot",
     date: "2026-11-16",
     credit: "Made by T.P.",
