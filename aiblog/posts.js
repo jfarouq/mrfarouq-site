@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "Glowpot",
+    date: "2026-11-16",
+    credit: "Made by T.P.",
+    model: "Nano Banana 2",
+    prompt: "Create a professional product photograph of Glowpot, a sleek, rounded white ceramic desk planter holding a small green succulent, with a green LED ring glowing around its base and a tiny water-level window on its side. The planter sits on a tidy wooden student desk next to an open laptop, a stack of notebooks, and a ceramic mug, with a window in the background showing warm late-afternoon sunlight. Shot from a direct angle at eye level, with a softly blurred background and warm yellow/orange lighting with gentle highlights on the ceramic. Clean, modern, minimalist advertisement style, sharp focus on the product, high resolution, 4K, commercial photography.",
+    details: [{"label": "Product Name", "value": "Glowpot"}, {"label": "Description", "value": "The goal of this product is for you to be able to see what your plant needs through the flashing color of the LED light. If the pot is flashing green, this means that everything is good. Flashing yellow could mean that the water in the reservoir is low, and flashing blue could mean that the plant itself needs more light. This pot also waters the plant automatically through the water reservoir hidden in the base of the pot. The bar in front of the pot shows the amount of water that is left in the water reservoir."}, {"label": "Reflection", "value": "In my prompt, I was thorough with what I wanted the AI model to create. I had a very detailed explanation about every aspect of the image, and because I did, it is easier for the AI to interpret it and create a more accurate result. Having detailed phrases such as “create a professional product,” “softly blurred background,” etc. really enhanced the AI's ability to create an image that suits the idea of what I had in mind for the image that was generated."}],
+    image: "blog_2026-11-16_tp_nanobanana2_glowpot.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "Unlimited Marshmallow",
     date: "2026-11-16",
     credit: "Made by A.V.",
