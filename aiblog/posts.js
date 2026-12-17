@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "San Francisco Sunset Slugger",
+    date: "2026-12-01",
+    credit: "Made by C.K.",
+    model: "Nano Banana 2",
+    prompt: "Subject: Junghoo Lee (Baseball Player)\nSetting: The most critical element is the warm, saturated, and dramatic lighting. The phrase \"vibrant sunset of deep oranges, purples, and pinks\". He is positioned in a baseball stadium inspired by Oracle Park, with palm trees, stadium lighting, and the San Francisco Bay visible in the background under a dramatic, vibrant sunset of deep oranges, purples, and pinks.\nIntricacies: Junghoo Lee is standing confidently as a character. He has his recognizable sharp, handsome features, like strong eyebrows, expressive eyes, and a natural, slightly messy dark hairstyle, with a confident, slight smile. He is wearing an orange and black San Francisco baseball uniform with dirt and smudge marks on the pants, featuring the number \"51\" and \"San Francisco\" across the chest. He wears wristbands, a batting glove, and holds a worn wooden baseball bat resting over one shoulder while wearing a baseball glove on his other hand.\nStyle: The art style uses heavy ink outlines, stylized brushwork, and cinematic rim lighting from the setting sun, capturing a cinematic, hand-drawn look. A stylized, vintage-graffiti-style text reads \"SAN FRANCISCO\" at the bottom with decorative flourishes, consistent with the promotional art of an open-world crime thriller. The overall camera angle is a medium-full shot with a warm, saturated color palette.",
+    quote: "The GTA style was successfully made by including key terms related to the style, genre and overall feel of the game. To make the image have a distinct GTA look, I included phrases such as “heavy ink outlines, stylized brushwork,” “cinematic rim lighting,” “vibrant sunset of deep oranges, purples, and pinks,” and “palm trees” to create the classic coastal setting.",
+    image: "blog_2026-12-01_ck_nanobanana2_baseball.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "GPU Launch at Miami International",
     date: "2026-12-01",
     credit: "Made by J.P.",
