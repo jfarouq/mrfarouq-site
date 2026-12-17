@@ -20,6 +20,16 @@
 
 const POSTS = [
   {
+    title: "Unlimited Marshmallow",
+    date: "2026-11-16",
+    credit: "Made by A.V.",
+    model: "Nano Banana 2",
+    prompt: "Create me an image of my invention. My invention is called the “Unlimited Marshmallow.” This machine is built like a popcorn machine, but instead of popcorn it makes marshmallows nonstop. It's located at a cinema where people buy their drinks and snacks. There is a big line of people waiting for their turn to get the “Unlimited Marshmallow.” The room is not too dark nor too bright, but the machine is colorful and stands out in the room. I want the angle to be from the front. Please make this image cartoony and not realistic.",
+    details: [{"label": "Product Name", "value": "Unlimited Marshmallow"}, {"label": "Description", "value": "Unlimited Marshmallow is a sweet, vibrant and big snack machine that produces unlimited marshmallows at the cinema. This machine is built like a popcorn machine, but instead of popcorn it produces soft and fluffy marshmallows."}, {"label": "Reflection", "value": "My prompt was successful on the first try because I provided specific, thorough details. For example, by clearly describing the location and setting of the scene, the generator produced an image that matched my vision perfectly."}],
+    image: "blog_2026-11-16_av_nanobanana2_unlimited_marshmallow.jpg",
+    tags: ["Image Generation", "Gemini"]
+  },
+  {
     title: "HeartHealer",
     date: "2026-11-16",
     credit: "Made by P.T.",
